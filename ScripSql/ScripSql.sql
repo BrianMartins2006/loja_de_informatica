@@ -44,14 +44,6 @@ INSERT INTO produto (nome, preco, estoque, categoria_id) VALUES
 ('Monitor LG 24” IPS', 799.00, 10, 3),
 ('Headset Gamer HyperX', 459.90, 12, 5);
 
--- Vendas
-INSERT INTO venda (produto_id, quantidade) VALUES
-(1, 2),  -- 2 Mouses
-(3, 1),  -- 1 Placa de Vídeo
-(5, 3),  -- 3 SSDs
-(6, 1),  -- 1 Monitor
-(2, 2);  -- 2 Teclados
-
 -- Usuario inicial
 INSERT INTO users (email, senha_hash, pergunta_seguranca, resposta_hash)
 VALUES('adm@gmail.com', '$2a$10$/oo2YPwGn8lc5TBkemFJ1ukFCOYjP5E6CcRc5RufHzoLSeOt1Xg62', 'Qual o nome do professor da diciplina?','$2a$10$gwGlhnlB8DEoOkSVOQYAhOCpYbmo7xLpawrhXAAUBYimAXeanMYJS');
